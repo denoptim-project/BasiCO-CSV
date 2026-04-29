@@ -1,0 +1,2297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created by COPASI version 4.46 (Build 300) on 2026-04-29 17:28 with libSBML version 5.20.5. -->
+<sbml xmlns="http://www.sbml.org/sbml/level2/version4" level="2" version="4">
+  <model metaid="COPASI0" id="_8reactModel" name="8reactModel">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <pre>ACS Catal. 2018, 8, 11119−11133</pre>
+      </body>
+    </notes>
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
+        <rdf:Description rdf:about="#COPASI0">
+          <dcterms:created rdf:parseType="Resource">
+            <dcterms:W3CDTF>2017-07-07T11:49:50Z</dcterms:W3CDTF>
+          </dcterms:created>
+          <dcterms:modified rdf:parseType="Resource">
+            <dcterms:W3CDTF>2017-07-07T11:49:50Z</dcterms:W3CDTF>
+          </dcterms:modified>
+        </rdf:Description>
+      </rdf:RDF>
+      <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+        <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+          <rdf:Description rdf:about="#COPASI0">
+            <dcterms:created>
+              <rdf:Description>
+                <dcterms:W3CDTF>2017-07-07T11:49:50Z</dcterms:W3CDTF>
+              </rdf:Description>
+            </dcterms:created>
+          </rdf:Description>
+        </rdf:RDF>
+      </copasi:COPASI>
+      <layout:listOfLayouts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:layout="http://projects.eml.org/bcb/sbml/level2">
+        <annotation>
+          <render:listOfGlobalRenderInformation xmlns:render="http://projects.eml.org/bcb/sbml/render/level2">
+            <render:renderInformation render:id="GlobalRenderInformation_0" render:name="Copasi simple style" render:backgroundColor="#FFFFFFFF">
+              <render:listOfColorDefinitions>
+                <render:colorDefinition render:id="black" render:value="#000000"/>
+                <render:colorDefinition render:id="white" render:value="#ffffff"/>
+                <render:colorDefinition render:id="transparent" render:value="#ffffff00"/>
+                <render:colorDefinition render:id="EmptySetOutline" render:value="#808080"/>
+                <render:colorDefinition render:id="EmptySetGradientStart" render:value="#ffffff"/>
+                <render:colorDefinition render:id="EmptySetGradientEnd" render:value="#d3d3d3"/>
+                <render:colorDefinition render:id="CompartmentBorder" render:value="#e69600b0"/>
+                <render:colorDefinition render:id="CloneMarkerColor" render:value="#ffa500"/>
+                <render:colorDefinition render:id="CurveColor" render:value="#000000a0"/>
+                <render:colorDefinition render:id="ModulationCurveColor" render:value="#0000a0a0"/>
+              </render:listOfColorDefinitions>
+              <render:listOfGradientDefinitions>
+                <render:linearGradient render:id="cloneMarker" render:x1="50%" render:x2="50%">
+                  <render:stop render:offset="0" render:stop-color="transparent"/>
+                  <render:stop render:offset="0.75" render:stop-color="transparent"/>
+                  <render:stop render:offset="0.76" render:stop-color="CloneMarkerColor"/>
+                  <render:stop render:offset="1" render:stop-color="CloneMarkerColor"/>
+                </render:linearGradient>
+                <render:linearGradient render:id="EmptySetGradient">
+                  <render:stop render:offset="0" render:stop-color="EmptySetGradientStart"/>
+                  <render:stop render:offset="100%" render:stop-color="EmptySetGradientEnd"/>
+                </render:linearGradient>
+              </render:listOfGradientDefinitions>
+              <render:listOfLineEndings>
+                <render:lineEnding render:id="ActivationHead" render:enableRotationalMapping="true">
+                  <layout:boundingBox layout:id="bb">
+                    <layout:position layout:x="-12" layout:y="-6"/>
+                    <layout:dimensions layout:width="12" layout:height="12"/>
+                  </layout:boundingBox>
+                  <render:g render:stroke="CurveColor" render:stroke-width="1" render:fill="white" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top">
+                    <render:ellipse render:stroke="black" render:stroke-width="1" render:cx="50%" render:cy="50%" render:rx="50%"/>
+                  </render:g>
+                </render:lineEnding>
+                <render:lineEnding render:id="TransitionHead" render:enableRotationalMapping="true">
+                  <layout:boundingBox layout:id="bb">
+                    <layout:position layout:x="-8" layout:y="-6"/>
+                    <layout:dimensions layout:width="12" layout:height="12"/>
+                  </layout:boundingBox>
+                  <render:g render:stroke="CurveColor" render:stroke-width="0.001" render:fill="CurveColor" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top">
+                    <render:polygon render:fill="CurveColor">
+                      <render:listOfElements>
+                        <render:element xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="RenderPoint" render:x="0" render:y="0"/>
+                        <render:element xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="RenderPoint" render:x="100%" render:y="50%"/>
+                        <render:element xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="RenderPoint" render:x="0" render:y="100%"/>
+                        <render:element xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="RenderPoint" render:x="33%" render:y="50%"/>
+                        <render:element xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="RenderPoint" render:x="0" render:y="0"/>
+                      </render:listOfElements>
+                    </render:polygon>
+                  </render:g>
+                </render:lineEnding>
+                <render:lineEnding render:id="ModulationHead" render:enableRotationalMapping="true">
+                  <layout:boundingBox layout:id="bb">
+                    <layout:position layout:x="-5" layout:y="-5"/>
+                    <layout:dimensions layout:width="10" layout:height="10"/>
+                  </layout:boundingBox>
+                  <render:g render:stroke="ModulationCurveColor" render:stroke-width="1" render:fill="ModulationCurveColor" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top">
+                    <render:ellipse render:cx="50%" render:cy="50%" render:rx="45%"/>
+                  </render:g>
+                </render:lineEnding>
+                <render:lineEnding render:id="InhibitionHead" render:enableRotationalMapping="true">
+                  <layout:boundingBox layout:id="bb">
+                    <layout:position layout:x="-0.5" layout:y="-4"/>
+                    <layout:dimensions layout:width="0.6" layout:height="8"/>
+                  </layout:boundingBox>
+                  <render:g render:stroke="black" render:stroke-width="2" render:fill="black" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top">
+                    <render:polygon>
+                      <render:listOfElements>
+                        <render:element xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="RenderPoint" render:x="0" render:y="0"/>
+                        <render:element xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="RenderPoint" render:x="0.3" render:y="0"/>
+                        <render:element xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="RenderPoint" render:x="0.3" render:y="8"/>
+                        <render:element xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="RenderPoint" render:x="0" render:y="8"/>
+                      </render:listOfElements>
+                    </render:polygon>
+                  </render:g>
+                </render:lineEnding>
+              </render:listOfLineEndings>
+              <render:listOfStyles>
+                <render:style render:roleList="invisible">
+                  <render:g render:stroke="#ffffff00" render:stroke-width="0" render:fill="#ffffff00" render:fill-rule="nonzero" render:font-family="sans-serif" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top" render:font-size="0"/>
+                </render:style>
+                <render:style render:roleList="defaultText" render:typeList="TEXTGLYPH">
+                  <render:g render:stroke="black" render:stroke-width="1" render:fill-rule="nonzero" render:font-family="Verdana" render:font-weight="normal" render:font-style="normal" render:text-anchor="middle" render:vtext-anchor="middle" render:font-size="12"/>
+                </render:style>
+                <render:style render:roleList="sidesubstrate substrate" render:typeList="REACTIONGLYPH">
+                  <render:g render:stroke="CurveColor" render:stroke-width="3" render:fill-rule="nonzero" render:font-family="sans-serif" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top" render:font-size="0"/>
+                </render:style>
+                <render:style render:roleList="SBO-0000169 inhibition inhibitor">
+                  <render:g render:stroke="CurveColor" render:stroke-width="3" render:fill-rule="nonzero" render:endHead="InhibitionHead" render:font-family="sans-serif" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top" render:font-size="0"/>
+                </render:style>
+                <render:style render:roleList="SBO-0000168 modifier">
+                  <render:g render:stroke="ModulationCurveColor" render:stroke-width="3" render:fill="white" render:fill-rule="nonzero" render:endHead="ModulationHead" render:font-family="sans-serif" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top" render:font-size="0"/>
+                </render:style>
+                <render:style render:roleList="SBO-0000172 activator catalysis">
+                  <render:g render:stroke="CurveColor" render:stroke-width="3" render:fill="white" render:fill-rule="nonzero" render:endHead="ActivationHead" render:font-family="sans-serif" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top" render:font-size="0"/>
+                </render:style>
+                <render:style render:roleList="product sideproduct" render:typeList="product sideproduct">
+                  <render:g render:stroke="CurveColor" render:stroke-width="3" render:fill-rule="nonzero" render:endHead="TransitionHead" render:font-family="sans-serif" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top" render:font-size="0"/>
+                </render:style>
+                <render:style render:roleList="NO-SBO SBO-0000285" render:typeList="SPECIESGLYPH">
+                  <render:g render:stroke-width="0" render:fill="#a0e0a030" render:fill-rule="nonzero" render:font-family="sans-serif" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top" render:font-size="0">
+                    <render:rectangle render:x="0" render:y="0" render:width="100%" render:height="100%"/>
+                  </render:g>
+                </render:style>
+                <render:style render:roleList="SBO-0000289" render:typeList="COMPARTMENTGLYPH">
+                  <render:g render:stroke="CompartmentBorder" render:stroke-width="7" render:fill-rule="nonzero" render:font-family="sans-serif" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top" render:font-size="0">
+                    <render:rectangle render:x="0" render:y="0" render:width="100%" render:height="100%" render:rx="20" render:ry="20"/>
+                  </render:g>
+                </render:style>
+                <render:style render:typeList="ANY">
+                  <render:g render:stroke="black" render:stroke-width="0" render:fill="#f0707070" render:fill-rule="nonzero" render:font-family="sans-serif" render:font-weight="normal" render:font-style="normal" render:text-anchor="start" render:vtext-anchor="top" render:font-size="0">
+                    <render:rectangle render:x="0" render:y="0" render:width="100%" render:height="100%"/>
+                  </render:g>
+                </render:style>
+              </render:listOfStyles>
+            </render:renderInformation>
+          </render:listOfGlobalRenderInformation>
+        </annotation>
+        <layout:layout layout:id="layout_0" layout:name="COPASI autolayout">
+          <layout:dimensions layout:width="249.229593526393" layout:height="88.644603960599"/>
+          <layout:listOfSpeciesGlyphs>
+            <layout:speciesGlyph layout:id="layout_glyph_0" layout:species="FAB_PROL">
+              <layout:boundingBox>
+                <layout:position layout:x="264.424109832217" layout:y="0"/>
+                <layout:dimensions layout:width="148" layout:height="28"/>
+              </layout:boundingBox>
+            </layout:speciesGlyph>
+            <layout:speciesGlyph layout:id="layout_glyph_1" layout:species="FAB">
+              <layout:boundingBox>
+                <layout:position layout:x="311.888016011191" layout:y="171.416271897387"/>
+                <layout:dimensions layout:width="52" layout:height="28"/>
+              </layout:boundingBox>
+            </layout:speciesGlyph>
+            <layout:speciesGlyph layout:id="layout_glyph_2" layout:species="FAB_EPX">
+              <layout:boundingBox>
+                <layout:position layout:x="376.934558542562" layout:y="254.940440916453"/>
+                <layout:dimensions layout:width="132" layout:height="28"/>
+              </layout:boundingBox>
+            </layout:speciesGlyph>
+            <layout:speciesGlyph layout:id="layout_glyph_3" layout:species="EPX">
+              <layout:boundingBox>
+                <layout:position layout:x="226.620926923391" layout:y="285.999851737896"/>
+                <layout:dimensions layout:width="52" layout:height="28"/>
+              </layout:boundingBox>
+            </layout:speciesGlyph>
+            <layout:speciesGlyph layout:id="layout_glyph_4" layout:species="P1">
+              <layout:boundingBox>
+                <layout:position layout:x="418.341187431353" layout:y="310.975588747687"/>
+                <layout:dimensions layout:width="36" layout:height="28"/>
+              </layout:boundingBox>
+            </layout:speciesGlyph>
+            <layout:speciesGlyph layout:id="layout_glyph_5" layout:species="PROL">
+              <layout:boundingBox>
+                <layout:position layout:x="384.610153318725" layout:y="111.433023203307"/>
+                <layout:dimensions layout:width="68" layout:height="28"/>
+              </layout:boundingBox>
+            </layout:speciesGlyph>
+            <layout:speciesGlyph layout:id="layout_glyph_6" layout:species="FAB_H2O">
+              <layout:boundingBox>
+                <layout:position layout:x="115.634410259719" layout:y="198.8063951273"/>
+                <layout:dimensions layout:width="132" layout:height="28"/>
+              </layout:boundingBox>
+            </layout:speciesGlyph>
+            <layout:speciesGlyph layout:id="layout_glyph_7" layout:species="H2O">
+              <layout:boundingBox>
+                <layout:position layout:x="165.155059921376" layout:y="79.5914646097757"/>
+                <layout:dimensions layout:width="52" layout:height="28"/>
+              </layout:boundingBox>
+            </layout:speciesGlyph>
+            <layout:speciesGlyph layout:id="layout_glyph_8" layout:species="P2">
+              <layout:boundingBox>
+                <layout:position layout:x="508.578150450402" layout:y="194.779407901466"/>
+                <layout:dimensions layout:width="36" layout:height="28"/>
+              </layout:boundingBox>
+            </layout:speciesGlyph>
+            <layout:speciesGlyph layout:id="layout_glyph_9" layout:species="PP1">
+              <layout:boundingBox>
+                <layout:position layout:x="318.527861768034" layout:y="371.157088260209"/>
+                <layout:dimensions layout:width="52" layout:height="28"/>
+              </layout:boundingBox>
+            </layout:speciesGlyph>
+            <layout:speciesGlyph layout:id="layout_glyph_10" layout:species="PP2">
+              <layout:boundingBox>
+                <layout:position layout:x="492.021245516295" layout:y="88.5726942791138"/>
+                <layout:dimensions layout:width="52" layout:height="28"/>
+              </layout:boundingBox>
+            </layout:speciesGlyph>
+            <layout:speciesGlyph layout:id="layout_glyph_11" layout:species="FAB_H2O_EPX">
+              <layout:boundingBox>
+                <layout:position layout:x="0" layout:y="327.889082335704"/>
+                <layout:dimensions layout:width="212" layout:height="28"/>
+              </layout:boundingBox>
+            </layout:speciesGlyph>
+          </layout:listOfSpeciesGlyphs>
+          <layout:listOfReactionGlyphs>
+            <layout:reactionGlyph layout:id="layout_glyph_12" layout:reaction="rb10">
+              <layout:curve>
+                <layout:listOfCurveSegments>
+                  <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="LineSegment">
+                    <layout:start layout:x="174.677442930323" layout:y="288.691482199917"/>
+                    <layout:end layout:x="163.564676071168" layout:y="297.240078090228"/>
+                  </layout:curveSegment>
+                </layout:listOfCurveSegments>
+              </layout:curve>
+              <layout:boundingBox>
+                <layout:position layout:x="169.121059500746" layout:y="292.965780145072"/>
+                <layout:dimensions layout:width="0" layout:height="0"/>
+              </layout:boundingBox>
+              <layout:listOfSpeciesReferenceGlyphs>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_13" layout:speciesGlyph="layout_glyph_6" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="174.677442930323" layout:y="288.691482199917"/>
+                        <layout:end layout:x="182.80703137019" layout:y="231.8063951273"/>
+                        <layout:basePoint1 layout:x="185.790209789479" layout:y="280.142886309607"/>
+                        <layout:basePoint2 layout:x="187.076812294623" layout:y="253.837491745876"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_14" layout:speciesGlyph="layout_glyph_3" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="174.677442930323" layout:y="288.691482199917"/>
+                        <layout:end layout:x="221.620926923391" layout:y="290.789028411797"/>
+                        <layout:basePoint1 layout:x="185.790209789479" layout:y="280.142886309607"/>
+                        <layout:basePoint2 layout:x="206.483760071224" layout:y="283.328808388124"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_15" layout:speciesGlyph="layout_glyph_11" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="163.564676071168" layout:y="297.240078090228"/>
+                        <layout:end layout:x="130.448096718051" layout:y="322.889082335704"/>
+                        <layout:basePoint1 layout:x="152.451909212012" layout:y="305.788673980538"/>
+                        <layout:basePoint2 layout:x="138.671811250243" layout:y="316.476027130699"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+              </layout:listOfSpeciesReferenceGlyphs>
+            </layout:reactionGlyph>
+            <layout:reactionGlyph layout:id="layout_glyph_16" layout:reaction="rb03">
+              <layout:curve>
+                <layout:listOfCurveSegments>
+                  <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="LineSegment">
+                    <layout:start layout:x="345.796631394034" layout:y="102.606224971388"/>
+                    <layout:end layout:x="341.81413391076" layout:y="88.4637602163533"/>
+                  </layout:curveSegment>
+                </layout:listOfCurveSegments>
+              </layout:curve>
+              <layout:boundingBox>
+                <layout:position layout:x="343.805382652397" layout:y="95.5349925938707"/>
+                <layout:dimensions layout:width="0" layout:height="0"/>
+              </layout:boundingBox>
+              <layout:listOfSpeciesReferenceGlyphs>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_17" layout:speciesGlyph="layout_glyph_1" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="345.796631394034" layout:y="102.606224971388"/>
+                        <layout:end layout:x="341.178231529391" layout:y="166.416271897387"/>
+                        <layout:basePoint1 layout:x="349.779128877308" layout:y="116.748689726423"/>
+                        <layout:basePoint2 layout:x="346.474304574168" layout:y="145.118097000664"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_18" layout:speciesGlyph="layout_glyph_5" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="345.796631394034" layout:y="102.606224971388"/>
+                        <layout:end layout:x="379.610153318725" layout:y="120.512436762134"/>
+                        <layout:basePoint1 layout:x="349.779128877308" layout:y="116.748689726423"/>
+                        <layout:basePoint2 layout:x="365.690265468835" layout:y="122.166179433037"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_19" layout:speciesGlyph="layout_glyph_0" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="341.81413391076" layout:y="88.4637602163533"/>
+                        <layout:end layout:x="338.237492575346" layout:y="33"/>
+                        <layout:basePoint1 layout:x="337.831636427486" layout:y="74.3212954613186"/>
+                        <layout:basePoint2 layout:x="337.038940130597" layout:y="50.1250315419006"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+              </layout:listOfSpeciesReferenceGlyphs>
+            </layout:reactionGlyph>
+            <layout:reactionGlyph layout:id="layout_glyph_20" layout:reaction="ro02">
+              <layout:curve>
+                <layout:listOfCurveSegments>
+                  <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="LineSegment">
+                    <layout:start layout:x="433.057281471822" layout:y="199.561584364994"/>
+                    <layout:end layout:x="433.203354201837" layout:y="199.552695148949"/>
+                  </layout:curveSegment>
+                </layout:listOfCurveSegments>
+              </layout:curve>
+              <layout:boundingBox>
+                <layout:position layout:x="433.13031783683" layout:y="199.557139756971"/>
+                <layout:dimensions layout:width="0" layout:height="0"/>
+              </layout:boundingBox>
+              <layout:listOfSpeciesReferenceGlyphs>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_21" layout:speciesGlyph="layout_glyph_2" layout:role="substrate">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="433.057281471822" layout:y="199.561584364994"/>
+                        <layout:end layout:x="440.189225748998" layout:y="249.940440916453"/>
+                        <layout:basePoint1 layout:x="432.911208741807" layout:y="199.57047358104"/>
+                        <layout:basePoint2 layout:x="436.513699062899" layout:y="224.757679552758"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_22" layout:speciesGlyph="layout_glyph_5" layout:role="substrate">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="433.057281471822" layout:y="199.561584364994"/>
+                        <layout:end layout:x="422.275238261007" layout:y="144.433023203307"/>
+                        <layout:basePoint1 layout:x="432.911208741807" layout:y="199.57047358104"/>
+                        <layout:basePoint2 layout:x="427.556705318903" layout:y="172.003970696185"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_23" layout:speciesGlyph="layout_glyph_8" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="433.203354201837" layout:y="199.552695148949"/>
+                        <layout:end layout:x="503.578150450402" layout:y="206.500937948644"/>
+                        <layout:basePoint1 layout:x="433.349426931853" layout:y="199.543805932903"/>
+                        <layout:basePoint2 layout:x="468.500306873631" layout:y="203.020149636762"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_24" layout:speciesGlyph="layout_glyph_1" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="433.203354201837" layout:y="199.552695148949"/>
+                        <layout:end layout:x="368.888016011191" layout:y="190.004026790985"/>
+                        <layout:basePoint1 layout:x="433.349426931853" layout:y="199.543805932903"/>
+                        <layout:basePoint2 layout:x="401.155239654026" layout:y="194.771694057933"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+              </layout:listOfSpeciesReferenceGlyphs>
+            </layout:reactionGlyph>
+            <layout:reactionGlyph layout:id="layout_glyph_25" layout:reaction="ro01">
+              <layout:curve>
+                <layout:listOfCurveSegments>
+                  <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="LineSegment">
+                    <layout:start layout:x="397.671795008964" layout:y="224.330665722623"/>
+                    <layout:end layout:x="393.306019588027" layout:y="230.131585548889"/>
+                  </layout:curveSegment>
+                </layout:listOfCurveSegments>
+              </layout:curve>
+              <layout:boundingBox>
+                <layout:position layout:x="395.488907298495" layout:y="227.231125635756"/>
+                <layout:dimensions layout:width="0" layout:height="0"/>
+              </layout:boundingBox>
+              <layout:listOfSpeciesReferenceGlyphs>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_26" layout:speciesGlyph="layout_glyph_2" layout:role="substrate">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="397.671795008964" layout:y="224.330665722623"/>
+                        <layout:end layout:x="427.520314128141" layout:y="249.940440916453"/>
+                        <layout:basePoint1 layout:x="402.037570429901" layout:y="218.529745896357"/>
+                        <layout:basePoint2 layout:x="415.870386134255" layout:y="232.784863449839"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_27" layout:speciesGlyph="layout_glyph_5" layout:role="substrate">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="397.671795008964" layout:y="224.330665722623"/>
+                        <layout:end layout:x="415.227874482489" layout:y="144.433023203307"/>
+                        <layout:basePoint1 layout:x="402.037570429901" layout:y="218.529745896357"/>
+                        <layout:basePoint2 layout:x="409.724166311429" layout:y="180.031154593266"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_28" layout:speciesGlyph="layout_glyph_4" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="393.306019588027" layout:y="230.131585548889"/>
+                        <layout:end layout:x="426.226781147228" layout:y="305.975588747687"/>
+                        <layout:basePoint1 layout:x="388.940244167089" layout:y="235.932505375155"/>
+                        <layout:basePoint2 layout:x="406.492068801925" layout:y="272.404277017987"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_29" layout:speciesGlyph="layout_glyph_1" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="393.306019588027" layout:y="230.131585548889"/>
+                        <layout:end layout:x="357.089612571017" layout:y="204.416271897387"/>
+                        <layout:basePoint1 layout:x="388.940244167089" layout:y="235.932505375155"/>
+                        <layout:basePoint2 layout:x="371.923484513819" layout:y="221.624618592837"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+              </layout:listOfSpeciesReferenceGlyphs>
+            </layout:reactionGlyph>
+            <layout:reactionGlyph layout:id="layout_glyph_30" layout:reaction="rb02">
+              <layout:curve>
+                <layout:listOfCurveSegments>
+                  <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="LineSegment">
+                    <layout:start layout:x="249.495493005101" layout:y="154.508376287207"/>
+                    <layout:end layout:x="241.206780234444" layout:y="161.838628974579"/>
+                  </layout:curveSegment>
+                </layout:listOfCurveSegments>
+              </layout:curve>
+              <layout:boundingBox>
+                <layout:position layout:x="245.351136619773" layout:y="158.173502630893"/>
+                <layout:dimensions layout:width="0" layout:height="0"/>
+              </layout:boundingBox>
+              <layout:listOfSpeciesReferenceGlyphs>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_31" layout:speciesGlyph="layout_glyph_1" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="249.495493005101" layout:y="154.508376287207"/>
+                        <layout:end layout:x="306.888016011191" layout:y="170.618191834277"/>
+                        <layout:basePoint1 layout:x="257.784205775757" layout:y="147.178123599835"/>
+                        <layout:basePoint2 layout:x="284.408289086138" layout:y="157.065594545213"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_32" layout:speciesGlyph="layout_glyph_7" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="249.495493005101" layout:y="154.508376287207"/>
+                        <layout:end layout:x="214.779480534501" layout:y="112.591464609776"/>
+                        <layout:basePoint1 layout:x="257.784205775757" layout:y="147.178123599835"/>
+                        <layout:basePoint2 layout:x="238.354021347793" layout:y="128.052230932962"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_33" layout:speciesGlyph="layout_glyph_6" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="241.206780234444" layout:y="161.838628974579"/>
+                        <layout:end layout:x="203.963580954814" layout:y="193.8063951273"/>
+                        <layout:basePoint1 layout:x="232.918067463788" layout:y="169.168881661951"/>
+                        <layout:basePoint2 layout:x="216.368646016637" layout:y="183.320201566468"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+              </layout:listOfSpeciesReferenceGlyphs>
+            </layout:reactionGlyph>
+            <layout:reactionGlyph layout:id="layout_glyph_34" layout:reaction="rpp1">
+              <layout:curve>
+                <layout:listOfCurveSegments>
+                  <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="LineSegment">
+                    <layout:start layout:x="371.129519186215" layout:y="298.563013691222"/>
+                    <layout:end layout:x="361.286525776481" layout:y="297.395880215894"/>
+                  </layout:curveSegment>
+                </layout:listOfCurveSegments>
+              </layout:curve>
+              <layout:boundingBox>
+                <layout:position layout:x="366.208022481348" layout:y="297.979446953558"/>
+                <layout:dimensions layout:width="0" layout:height="0"/>
+              </layout:boundingBox>
+              <layout:listOfSpeciesReferenceGlyphs>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_35" layout:speciesGlyph="layout_glyph_2" layout:role="substrate">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="371.129519186215" layout:y="298.563013691222"/>
+                        <layout:end layout:x="404.698439515542" layout:y="287.940440916453"/>
+                        <layout:basePoint1 layout:x="380.97251259595" layout:y="299.730147166549"/>
+                        <layout:basePoint2 layout:x="395.296224408179" layout:y="294.127077410333"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_36" layout:speciesGlyph="layout_glyph_4" layout:role="substrate">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="371.129519186215" layout:y="298.563013691222"/>
+                        <layout:end layout:x="413.341187431353" layout:y="314.488699579899"/>
+                        <layout:basePoint1 layout:x="380.97251259595" layout:y="299.730147166549"/>
+                        <layout:basePoint2 layout:x="399.617598366085" layout:y="307.401206742056"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_37" layout:speciesGlyph="layout_glyph_9" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="361.286525776481" layout:y="297.395880215894"/>
+                        <layout:end layout:x="346.005430551283" layout:y="366.157088260209"/>
+                        <layout:basePoint1 layout:x="351.443532366746" layout:y="296.228746740567"/>
+                        <layout:basePoint2 layout:x="346.263733106581" layout:y="330.901134131556"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_38" layout:speciesGlyph="layout_glyph_1" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="361.286525776481" layout:y="297.395880215894"/>
+                        <layout:end layout:x="340.212256229813" layout:y="204.416271897387"/>
+                        <layout:basePoint1 layout:x="351.443532366746" layout:y="296.228746740567"/>
+                        <layout:basePoint2 layout:x="343.367145945846" layout:y="250.030725950146"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+              </layout:listOfSpeciesReferenceGlyphs>
+            </layout:reactionGlyph>
+            <layout:reactionGlyph layout:id="layout_glyph_39" layout:reaction="rpp2">
+              <layout:curve>
+                <layout:listOfCurveSegments>
+                  <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="LineSegment">
+                    <layout:start layout:x="461.059549162517" layout:y="174.383705736333"/>
+                    <layout:end layout:x="455.379376789243" layout:y="164.897161604263"/>
+                  </layout:curveSegment>
+                </layout:listOfCurveSegments>
+              </layout:curve>
+              <layout:boundingBox>
+                <layout:position layout:x="458.21946297588" layout:y="169.640433670298"/>
+                <layout:dimensions layout:width="0" layout:height="0"/>
+              </layout:boundingBox>
+              <layout:listOfSpeciesReferenceGlyphs>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_40" layout:speciesGlyph="layout_glyph_2" layout:role="substrate">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="461.059549162517" layout:y="174.383705736333"/>
+                        <layout:end layout:x="448.251322162099" layout:y="249.940440916453"/>
+                        <layout:basePoint1 layout:x="466.739721535791" layout:y="183.870249868404"/>
+                        <layout:basePoint2 layout:x="458.915564942263" layout:y="219.276981425447"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_41" layout:speciesGlyph="layout_glyph_8" layout:role="substrate">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="461.059549162517" layout:y="174.383705736333"/>
+                        <layout:end layout:x="503.578150450402" layout:y="199.20511517433"/>
+                        <layout:basePoint1 layout:x="466.739721535791" layout:y="183.870249868404"/>
+                        <layout:basePoint2 layout:x="486.578979086415" layout:y="193.909318554385"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_42" layout:speciesGlyph="layout_glyph_10" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="455.379376789243" layout:y="164.897161604263"/>
+                        <layout:end layout:x="493.453308276168" layout:y="121.572694279114"/>
+                        <layout:basePoint1 layout:x="449.699204415969" layout:y="155.410617472192"/>
+                        <layout:basePoint2 layout:x="470.15621325275" layout:y="136.120019842635"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_43" layout:speciesGlyph="layout_glyph_1" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="455.379376789243" layout:y="164.897161604263"/>
+                        <layout:end layout:x="368.888016011191" layout:y="177.097110814745"/>
+                        <layout:basePoint1 layout:x="449.699204415969" layout:y="155.410617472192"/>
+                        <layout:basePoint2 layout:x="407.873567120261" layout:y="163.88222811045"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+              </layout:listOfSpeciesReferenceGlyphs>
+            </layout:reactionGlyph>
+            <layout:reactionGlyph layout:id="layout_glyph_44" layout:reaction="rb01">
+              <layout:curve>
+                <layout:listOfCurveSegments>
+                  <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="LineSegment">
+                    <layout:start layout:x="324.825114470891" layout:y="261.953131379562"/>
+                    <layout:end layout:x="339.593123178419" layout:y="264.576369289443"/>
+                  </layout:curveSegment>
+                </layout:listOfCurveSegments>
+              </layout:curve>
+              <layout:boundingBox>
+                <layout:position layout:x="332.209118824655" layout:y="263.264750334503"/>
+                <layout:dimensions layout:width="0" layout:height="0"/>
+              </layout:boundingBox>
+              <layout:listOfSpeciesReferenceGlyphs>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_45" layout:speciesGlyph="layout_glyph_1" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="324.825114470891" layout:y="261.953131379562"/>
+                        <layout:end layout:x="330.733890919492" layout:y="204.416271897387"/>
+                        <layout:basePoint1 layout:x="310.057105763364" layout:y="259.329893469681"/>
+                        <layout:basePoint2 layout:x="316.703496164546" layout:y="231.217273206064"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_46" layout:speciesGlyph="layout_glyph_3" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="324.825114470891" layout:y="261.953131379562"/>
+                        <layout:end layout:x="279.453691067444" layout:y="280.999851737896"/>
+                        <layout:basePoint1 layout:x="310.057105763364" layout:y="259.329893469681"/>
+                        <layout:basePoint2 layout:x="291.063396238523" layout:y="269.509063126318"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+                <layout:speciesReferenceGlyph layout:id="layout_glyph_47" layout:speciesGlyph="layout_glyph_2" layout:role="product">
+                  <layout:curve>
+                    <layout:listOfCurveSegments>
+                      <layout:curveSegment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CubicBezier">
+                        <layout:start layout:x="339.593123178419" layout:y="264.576369289443"/>
+                        <layout:end layout:x="371.934558542562" layout:y="267.544997626274"/>
+                        <layout:basePoint1 layout:x="354.361131885946" layout:y="267.199607199325"/>
+                        <layout:basePoint2 layout:x="366.839847391135" layout:y="268.02811189027"/>
+                      </layout:curveSegment>
+                    </layout:listOfCurveSegments>
+                  </layout:curve>
+                </layout:speciesReferenceGlyph>
+              </layout:listOfSpeciesReferenceGlyphs>
+            </layout:reactionGlyph>
+          </layout:listOfReactionGlyphs>
+          <layout:listOfTextGlyphs>
+            <layout:textGlyph layout:id="layout_glyph_48" layout:originOfText="FAB_PROL" layout:graphicalObject="layout_glyph_0">
+              <layout:boundingBox>
+                <layout:position layout:x="264.424109832217" layout:y="0"/>
+                <layout:dimensions layout:width="144" layout:height="24"/>
+              </layout:boundingBox>
+            </layout:textGlyph>
+            <layout:textGlyph layout:id="layout_glyph_49" layout:originOfText="FAB" layout:graphicalObject="layout_glyph_1">
+              <layout:boundingBox>
+                <layout:position layout:x="311.888016011191" layout:y="171.416271897387"/>
+                <layout:dimensions layout:width="48" layout:height="24"/>
+              </layout:boundingBox>
+            </layout:textGlyph>
+            <layout:textGlyph layout:id="layout_glyph_50" layout:originOfText="FAB_EPX" layout:graphicalObject="layout_glyph_2">
+              <layout:boundingBox>
+                <layout:position layout:x="376.934558542562" layout:y="254.940440916453"/>
+                <layout:dimensions layout:width="128" layout:height="24"/>
+              </layout:boundingBox>
+            </layout:textGlyph>
+            <layout:textGlyph layout:id="layout_glyph_51" layout:originOfText="EPX" layout:graphicalObject="layout_glyph_3">
+              <layout:boundingBox>
+                <layout:position layout:x="226.620926923391" layout:y="285.999851737896"/>
+                <layout:dimensions layout:width="48" layout:height="24"/>
+              </layout:boundingBox>
+            </layout:textGlyph>
+            <layout:textGlyph layout:id="layout_glyph_52" layout:originOfText="P1" layout:graphicalObject="layout_glyph_4">
+              <layout:boundingBox>
+                <layout:position layout:x="418.341187431353" layout:y="310.975588747687"/>
+                <layout:dimensions layout:width="32" layout:height="24"/>
+              </layout:boundingBox>
+            </layout:textGlyph>
+            <layout:textGlyph layout:id="layout_glyph_53" layout:originOfText="PROL" layout:graphicalObject="layout_glyph_5">
+              <layout:boundingBox>
+                <layout:position layout:x="384.610153318725" layout:y="111.433023203307"/>
+                <layout:dimensions layout:width="64" layout:height="24"/>
+              </layout:boundingBox>
+            </layout:textGlyph>
+            <layout:textGlyph layout:id="layout_glyph_54" layout:originOfText="FAB_H2O" layout:graphicalObject="layout_glyph_6">
+              <layout:boundingBox>
+                <layout:position layout:x="115.634410259719" layout:y="198.8063951273"/>
+                <layout:dimensions layout:width="128" layout:height="24"/>
+              </layout:boundingBox>
+            </layout:textGlyph>
+            <layout:textGlyph layout:id="layout_glyph_55" layout:originOfText="H2O" layout:graphicalObject="layout_glyph_7">
+              <layout:boundingBox>
+                <layout:position layout:x="165.155059921376" layout:y="79.5914646097757"/>
+                <layout:dimensions layout:width="48" layout:height="24"/>
+              </layout:boundingBox>
+            </layout:textGlyph>
+            <layout:textGlyph layout:id="layout_glyph_56" layout:originOfText="P2" layout:graphicalObject="layout_glyph_8">
+              <layout:boundingBox>
+                <layout:position layout:x="508.578150450402" layout:y="194.779407901466"/>
+                <layout:dimensions layout:width="32" layout:height="24"/>
+              </layout:boundingBox>
+            </layout:textGlyph>
+            <layout:textGlyph layout:id="layout_glyph_57" layout:originOfText="PP1" layout:graphicalObject="layout_glyph_9">
+              <layout:boundingBox>
+                <layout:position layout:x="318.527861768034" layout:y="371.157088260209"/>
+                <layout:dimensions layout:width="48" layout:height="24"/>
+              </layout:boundingBox>
+            </layout:textGlyph>
+            <layout:textGlyph layout:id="layout_glyph_58" layout:originOfText="PP2" layout:graphicalObject="layout_glyph_10">
+              <layout:boundingBox>
+                <layout:position layout:x="492.021245516295" layout:y="88.5726942791138"/>
+                <layout:dimensions layout:width="48" layout:height="24"/>
+              </layout:boundingBox>
+            </layout:textGlyph>
+            <layout:textGlyph layout:id="layout_glyph_59" layout:originOfText="FAB_H2O_EPX" layout:graphicalObject="layout_glyph_11">
+              <layout:boundingBox>
+                <layout:position layout:x="0" layout:y="327.889082335704"/>
+                <layout:dimensions layout:width="208" layout:height="24"/>
+              </layout:boundingBox>
+            </layout:textGlyph>
+          </layout:listOfTextGlyphs>
+        </layout:layout>
+      </layout:listOfLayouts>
+    </annotation>
+    <listOfUnitDefinitions>
+      <unitDefinition id="length" name="length">
+        <listOfUnits>
+          <unit kind="metre" exponent="1" scale="0" multiplier="1"/>
+        </listOfUnits>
+      </unitDefinition>
+      <unitDefinition id="area" name="area">
+        <listOfUnits>
+          <unit kind="metre" exponent="2" scale="0" multiplier="1"/>
+        </listOfUnits>
+      </unitDefinition>
+      <unitDefinition id="volume" name="volume">
+        <listOfUnits>
+          <unit kind="litre" exponent="1" scale="-3" multiplier="1"/>
+        </listOfUnits>
+      </unitDefinition>
+      <unitDefinition id="time" name="time">
+        <listOfUnits>
+          <unit kind="second" exponent="1" scale="0" multiplier="1"/>
+        </listOfUnits>
+      </unitDefinition>
+      <unitDefinition id="substance" name="substance">
+        <listOfUnits>
+          <unit kind="mole" exponent="1" scale="-3" multiplier="1"/>
+        </listOfUnits>
+      </unitDefinition>
+    </listOfUnitDefinitions>
+    <listOfCompartments>
+      <compartment id="compartment" name="compartment" spatialDimensions="3" size="1" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species metaid="COPASI1" id="FAB" name="FAB" compartment="compartment" initialConcentration="0.00170536" boundaryCondition="false" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI1">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:55:35Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </species>
+      <species metaid="COPASI2" id="FAB_EPX" name="FAB·EPX" compartment="compartment" initialConcentration="0" boundaryCondition="false" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI2">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T17:42:10Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </species>
+      <species metaid="COPASI3" id="EPX" name="EPX" compartment="compartment" initialConcentration="1.70206" boundaryCondition="false" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI3">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:55:33Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </species>
+      <species metaid="COPASI4" id="P1" name="P1" compartment="compartment" initialConcentration="0" boundaryCondition="false" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI4">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:56:11Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </species>
+      <species metaid="COPASI5" id="PROL" name="PROL" compartment="compartment" initialConcentration="5.7762" boundaryCondition="false" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI5">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T17:46:36Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </species>
+      <species metaid="COPASI6" id="FAB_H2O" name="FAB·H2O" compartment="compartment" initialConcentration="0" boundaryCondition="false" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI6">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T17:42:38Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </species>
+      <species metaid="COPASI7" id="H2O" name="H2O" compartment="compartment" initialConcentration="0.0013472344" boundaryCondition="false" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI7">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T17:49:07Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </species>
+      <species metaid="COPASI8" id="FAB_PROL" name="FAB·PROL" compartment="compartment" initialConcentration="0" boundaryCondition="false" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI8">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T17:45:22Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </species>
+      <species metaid="COPASI9" id="P2" name="P2" compartment="compartment" initialConcentration="0" boundaryCondition="false" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI9">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:56:14Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </species>
+      <species id="PP1" name="PP1" compartment="compartment" initialConcentration="0" boundaryCondition="false" constant="false"/>
+      <species id="PP2" name="PP2" compartment="compartment" initialConcentration="0" boundaryCondition="false" constant="false"/>
+      <species id="FAB_H2O_EPX" name="FAB·H2O·EPX" compartment="compartment" initialConcentration="0" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter metaid="COPASI10" id="a_Tkelvin" name="a_Tkelvin" value="273.15" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI10">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2017-07-07T11:52:39Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI11" id="a_Planck_kcalsec" name="a_Planck_kcalsec" value="1.5836e-37" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI11">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2017-07-07T11:53:16Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI12" id="a_Prefactor" name="a_Prefactor" value="5691757400401.2" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI12">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2017-07-07T11:54:47Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI13" id="a_Tcentig" name="a_Tcentig" value="0" constant="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI13">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-05-08T12:05:15Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI14" id="a_RTln24_5" name="a_RTln24.5" value="1.73625153932358" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI14">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-05-08T12:15:20Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI15" id="a_Rconst" name="a_Rconst" value="0.0019872" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI15">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-05-08T12:18:13Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI16" id="a_RT" name="a_RT" value="0.54280368" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI16">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-05-08T12:20:19Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI17" id="rb01H" name="rb01H" value="-15.8887208418823" constant="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI17">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-03T11:50:34Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI18" id="rb01S" name="rb01S" value="-0.0476353665463576" constant="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI18">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-03T11:50:49Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI19" id="rb01G" name="rb01G" value="-4.61337200906832" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI19">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-01T10:34:22Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI20" id="rb02H" name="rb02H" value="-16.9429707084973" constant="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI20">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-01T11:15:07Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter id="rb02S" name="rb02S" value="-0.0193" constant="true"/>
+      <parameter metaid="COPASI21" id="rb02G" name="rb02G" value="-13.4074272478208" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI21">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-01T10:49:30Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter id="rb03H" name="rb03H" value="-17" constant="true"/>
+      <parameter id="rb03S" name="rb03S" value="-0.0359737430514825" constant="true"/>
+      <parameter metaid="COPASI22" id="rb03G" name="rb03G" value="-8.91002362481115" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI22">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-01T10:51:37Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter id="rb10H" name="rb10H" value="-16.7460070564524" constant="true"/>
+      <parameter id="rb10S" name="rb10S" value="-0.0464" constant="true"/>
+      <parameter metaid="COPASI23" id="rb10G" name="rb10G" value="-5.80809859577599" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI23">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-01T10:54:27Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter id="ro01E" name="ro01E" value="3.45877569805832" constant="true"/>
+      <parameter id="ro01A" name="ro01A" value="482643.078235074" constant="true"/>
+      <parameter id="ro02E" name="ro02E" value="4.00007892762945" constant="true"/>
+      <parameter id="ro02A" name="ro02A" value="327793.835106259" constant="true"/>
+      <parameter id="ro05E" name="ro05E" value="41.62578265" constant="true"/>
+      <parameter id="ro05A" name="ro05A" value="0" constant="true"/>
+      <parameter id="ro06E" name="ro06E" value="35.8857646030237" constant="true"/>
+      <parameter id="ro06A" name="ro06A" value="0" constant="true"/>
+      <parameter metaid="COPASI24" id="rb01kr" name="rb01kr" value="1159072881.97353" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI24">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:23:39Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI25" id="rb02kr" name="rb02kr" value="106.667368146943" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI25">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:23:39Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI26" id="rb03kr" name="rb03kr" value="423040.060651783" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI26">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:23:39Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI27" id="rb10kr" name="rb10kr" value="128296863.518527" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI27">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:23:39Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI28" id="ro01k" name="ro01k" value="824.664161576431" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI28">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:35:45Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI29" id="ro02k" name="ro02k" value="206.613094102308" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI29">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:35:45Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI30" id="ro05k" name="ro05k" value="0" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI30">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:35:45Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI31" id="ro06k" name="ro06k" value="0" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI31">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:35:45Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI32" id="rb01k" name="rb01k" value="100000000" constant="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI32">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:44:12Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI33" id="rb02k" name="rb02k" value="100000000" constant="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI33">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:44:12Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI34" id="rb03k" name="rb03k" value="100000000" constant="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI34">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:44:12Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI35" id="rb10k" name="rb10k" value="100000000" constant="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI35">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:44:12Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI36" id="rppalpha" name="rppalpha" value="1.40979569658154" constant="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI36">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-01T13:35:33Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI37" id="rppbeta" name="rppbeta" value="1.31905934152989" constant="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI37">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-01T13:35:38Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI38" id="rpp1k" name="rpp1k" value="1453.89023703831" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI38">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-01T13:35:47Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI39" id="rpp2k" name="rpp2k" value="1360.31589781035" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI39">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-01T13:35:47Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI40" id="b_Regiosel" name="b_Regiosel" value="0" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI40">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-02T11:08:00Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter id="b_DUMMY" name="b_DUMMY" value="1e-06" constant="true"/>
+      <parameter metaid="COPASI41" id="b_Regiosel_0" name="b_Regiosel%" value="0" constant="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI41">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-17T11:56:15Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter metaid="COPASI42" id="b_Exp_H2Ofab" name="b_Exp_H2Ofab" value="0.79" constant="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI42">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-17T11:59:36Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+      </parameter>
+      <parameter id="Avogadro" name="Avogadro Constant" value="6.022140857e+23">
+        <annotation>
+          <avogadro xmlns="http://copasi.org/constant"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_1" name="Initial for a_Planck_kcalsec" value="1.5836e-37">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="a_Planck_kcalsec" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_5" name="Initial for a_Rconst" value="0.0019872">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="a_Rconst" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_7" name="Initial for rb01H" value="-15.8887208418823">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="rb01H" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_8" name="Initial for rb01S" value="-0.0476353665463576">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="rb01S" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_10" name="Initial for rb02H" value="-16.9429707084973">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="rb02H" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_11" name="Initial for rb02S" value="-0.0193">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="rb02S" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_13" name="Initial for rb03H" value="-17">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="rb03H" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_14" name="Initial for rb03S" value="-0.0359737430514825">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="rb03S" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_16" name="Initial for rb10H" value="-16.7460070564524">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="rb10H" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_17" name="Initial for rb10S" value="-0.0464">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="rb10S" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_20" name="Initial for ro01A" value="482643.078235074">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="ro01A" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_19" name="Initial for ro01E" value="3.45877569805832">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="ro01E" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_22" name="Initial for ro02A" value="327793.835106259">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="ro02A" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_21" name="Initial for ro02E" value="4.00007892762945">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="ro02E" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_24" name="Initial for ro05A" value="0">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="ro05A" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_23" name="Initial for ro05E" value="41.62578265">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="ro05E" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_26" name="Initial for ro06A" value="0">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="ro06A" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_25" name="Initial for ro06E" value="35.8857646030237">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="ro06E" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_39" name="Initial for rppalpha" value="1.40979569658154">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="rppalpha" type="InitialValue"/>
+        </annotation>
+      </parameter>
+      <parameter id="ModelValue_40" name="Initial for rppbeta" value="1.31905934152989">
+        <annotation>
+          <initialValue xmlns="http://copasi.org/initialValue" parent="rppbeta" type="InitialValue"/>
+        </annotation>
+      </parameter>
+    </listOfParameters>
+    <listOfInitialAssignments>
+      <initialAssignment symbol="H2O">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> b_Exp_H2Ofab </ci>
+            <ci> FAB </ci>
+          </apply>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_1">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> a_Planck_kcalsec </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_5">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> a_Rconst </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_7">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> rb01H </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_8">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> rb01S </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_10">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> rb02H </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_11">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> rb02S </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_13">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> rb03H </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_14">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> rb03S </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_16">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> rb10H </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_17">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> rb10S </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_20">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> ro01A </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_19">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> ro01E </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_22">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> ro02A </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_21">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> ro02E </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_24">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> ro05A </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_23">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> ro05E </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_26">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> ro06A </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_25">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> ro06E </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_39">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> rppalpha </ci>
+        </math>
+      </initialAssignment>
+      <initialAssignment symbol="ModelValue_40">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> rppbeta </ci>
+        </math>
+      </initialAssignment>
+    </listOfInitialAssignments>
+    <listOfRules>
+      <assignmentRule variable="a_Rconst">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <cn> 0.0019872 </cn>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="b_Regiosel">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <divide/>
+            <ci> P1 </ci>
+            <apply>
+              <plus/>
+              <ci> P1 </ci>
+              <ci> P2 </ci>
+              <cn type="e-notation"> 1 <sep/> -7 </cn>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="b_Regiosel_0">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <cn> 100 </cn>
+            <ci> b_Regiosel </ci>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="a_Tkelvin">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <plus/>
+            <cn> 273.15 </cn>
+            <ci> a_Tcentig </ci>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="a_RT">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> ModelValue_5 </ci>
+            <ci> a_Tkelvin </ci>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="a_RTln24_5">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> a_RT </ci>
+            <apply>
+              <ln/>
+              <cn> 24.5 </cn>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="rb01G">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <minus/>
+              <ci> ModelValue_7 </ci>
+              <ci> a_RTln24_5 </ci>
+            </apply>
+            <apply>
+              <times/>
+              <ci> a_Tkelvin </ci>
+              <ci> ModelValue_8 </ci>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="ro01k">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> ModelValue_20 </ci>
+            <apply>
+              <exp/>
+              <apply>
+                <divide/>
+                <apply>
+                  <minus/>
+                  <ci> ModelValue_19 </ci>
+                </apply>
+                <ci> a_RT </ci>
+              </apply>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="ro02k">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> ModelValue_22 </ci>
+            <apply>
+              <exp/>
+              <apply>
+                <divide/>
+                <apply>
+                  <minus/>
+                  <ci> ModelValue_21 </ci>
+                </apply>
+                <ci> a_RT </ci>
+              </apply>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="ro05k">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> ModelValue_24 </ci>
+            <apply>
+              <exp/>
+              <apply>
+                <divide/>
+                <apply>
+                  <minus/>
+                  <ci> ModelValue_23 </ci>
+                </apply>
+                <ci> a_RT </ci>
+              </apply>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="ro06k">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> ModelValue_26 </ci>
+            <apply>
+              <exp/>
+              <apply>
+                <divide/>
+                <apply>
+                  <minus/>
+                  <ci> ModelValue_25 </ci>
+                </apply>
+                <ci> a_RT </ci>
+              </apply>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="rpp1k">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> ModelValue_39 </ci>
+            <apply>
+              <plus/>
+              <ci> ro01k </ci>
+              <ci> ro02k </ci>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="rpp2k">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> ModelValue_40 </ci>
+            <apply>
+              <plus/>
+              <ci> ro01k </ci>
+              <ci> ro02k </ci>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="a_Planck_kcalsec">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <cn type="e-notation"> 1.5836 <sep/> -37 </cn>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="a_Prefactor">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <divide/>
+            <ci> a_RT </ci>
+            <apply>
+              <times/>
+              <ci> ModelValue_1 </ci>
+              <ci> Avogadro </ci>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="rb01kr">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> a_Prefactor </ci>
+            <apply>
+              <exp/>
+              <apply>
+                <divide/>
+                <ci> rb01G </ci>
+                <ci> a_RT </ci>
+              </apply>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="rb02G">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <minus/>
+              <ci> ModelValue_10 </ci>
+              <ci> a_RTln24_5 </ci>
+            </apply>
+            <apply>
+              <times/>
+              <ci> a_Tkelvin </ci>
+              <ci> ModelValue_11 </ci>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="rb02kr">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> a_Prefactor </ci>
+            <apply>
+              <exp/>
+              <apply>
+                <divide/>
+                <ci> rb02G </ci>
+                <ci> a_RT </ci>
+              </apply>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="rb03G">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <minus/>
+              <ci> ModelValue_13 </ci>
+              <ci> a_RTln24_5 </ci>
+            </apply>
+            <apply>
+              <times/>
+              <ci> a_Tkelvin </ci>
+              <ci> ModelValue_14 </ci>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="rb03kr">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> a_Prefactor </ci>
+            <apply>
+              <exp/>
+              <apply>
+                <divide/>
+                <ci> rb03G </ci>
+                <ci> a_RT </ci>
+              </apply>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="rb10G">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <minus/>
+              <ci> ModelValue_16 </ci>
+              <ci> a_RTln24_5 </ci>
+            </apply>
+            <apply>
+              <times/>
+              <ci> a_Tkelvin </ci>
+              <ci> ModelValue_17 </ci>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="rb10kr">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> a_Prefactor </ci>
+            <apply>
+              <exp/>
+              <apply>
+                <divide/>
+                <ci> rb10G </ci>
+                <ci> a_RT </ci>
+              </apply>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+    </listOfRules>
+    <listOfReactions>
+      <reaction metaid="COPASI43" id="rb01" name="rb01" reversible="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI43">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-05-08T12:10:38Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+        <listOfReactants>
+          <speciesReference species="FAB" stoichiometry="1"/>
+          <speciesReference species="EPX" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="FAB_EPX" stoichiometry="1"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> compartment </ci>
+              <apply>
+                <minus/>
+                <apply>
+                  <times/>
+                  <ci> rb01k </ci>
+                  <ci> FAB </ci>
+                  <ci> EPX </ci>
+                </apply>
+                <apply>
+                  <times/>
+                  <ci> rb01kr </ci>
+                  <ci> FAB_EPX </ci>
+                </apply>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="COPASI44" id="rb02" name="rb02" reversible="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI44">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T12:05:50Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+        <listOfReactants>
+          <speciesReference species="FAB" stoichiometry="1"/>
+          <speciesReference species="H2O" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="FAB_H2O" stoichiometry="1"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> compartment </ci>
+              <apply>
+                <minus/>
+                <apply>
+                  <times/>
+                  <ci> rb02k </ci>
+                  <ci> FAB </ci>
+                  <ci> H2O </ci>
+                </apply>
+                <apply>
+                  <times/>
+                  <ci> rb02kr </ci>
+                  <ci> FAB_H2O </ci>
+                </apply>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="COPASI45" id="rb03" name="rb03" reversible="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI45">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T12:05:40Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+        <listOfReactants>
+          <speciesReference species="FAB" stoichiometry="1"/>
+          <speciesReference species="PROL" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="FAB_PROL" stoichiometry="1"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> compartment </ci>
+              <apply>
+                <minus/>
+                <apply>
+                  <times/>
+                  <ci> rb03k </ci>
+                  <ci> FAB </ci>
+                  <ci> PROL </ci>
+                </apply>
+                <apply>
+                  <times/>
+                  <ci> rb03kr </ci>
+                  <ci> FAB_PROL </ci>
+                </apply>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="COPASI46" id="ro01" name="ro01" reversible="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI46">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T19:33:06Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+        <listOfReactants>
+          <speciesReference species="FAB_EPX" stoichiometry="1"/>
+          <speciesReference species="PROL" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="P1" stoichiometry="1"/>
+          <speciesReference species="FAB" stoichiometry="1"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> compartment </ci>
+              <ci> ro01k </ci>
+              <ci> FAB_EPX </ci>
+              <ci> PROL </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="COPASI47" id="ro02" name="ro02" reversible="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI47">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-10-31T12:05:51Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+        <listOfReactants>
+          <speciesReference species="FAB_EPX" stoichiometry="1"/>
+          <speciesReference species="PROL" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="P2" stoichiometry="1"/>
+          <speciesReference species="FAB" stoichiometry="1"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> compartment </ci>
+              <ci> ro02k </ci>
+              <ci> FAB_EPX </ci>
+              <ci> PROL </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="COPASI48" id="rpp1" name="rpp1" reversible="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI48">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-01T13:32:07Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+        <listOfReactants>
+          <speciesReference species="FAB_EPX" stoichiometry="1"/>
+          <speciesReference species="P1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PP1" stoichiometry="1"/>
+          <speciesReference species="FAB" stoichiometry="1"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> compartment </ci>
+              <ci> rpp1k </ci>
+              <ci> FAB_EPX </ci>
+              <ci> P1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="COPASI49" id="rpp2" name="rpp2" reversible="false">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI49">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-11-01T13:32:49Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+        <listOfReactants>
+          <speciesReference species="FAB_EPX" stoichiometry="1"/>
+          <speciesReference species="P2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PP2" stoichiometry="1"/>
+          <speciesReference species="FAB" stoichiometry="1"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> compartment </ci>
+              <ci> rpp2k </ci>
+              <ci> FAB_EPX </ci>
+              <ci> P2 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="COPASI50" id="rb10" name="rb10" reversible="true">
+        <annotation>
+          <copasi:COPASI xmlns:copasi="http://www.copasi.org/static/sbml">
+            <rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+              <rdf:Description rdf:about="#COPASI50">
+                <dcterms:created>
+                  <rdf:Description>
+                    <dcterms:W3CDTF>2018-12-21T11:05:15Z</dcterms:W3CDTF>
+                  </rdf:Description>
+                </dcterms:created>
+              </rdf:Description>
+            </rdf:RDF>
+          </copasi:COPASI>
+        </annotation>
+        <listOfReactants>
+          <speciesReference species="FAB_H2O" stoichiometry="1"/>
+          <speciesReference species="EPX" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="FAB_H2O_EPX" stoichiometry="1"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> compartment </ci>
+              <apply>
+                <minus/>
+                <apply>
+                  <times/>
+                  <ci> rb10k </ci>
+                  <ci> FAB_H2O </ci>
+                  <ci> EPX </ci>
+                </apply>
+                <apply>
+                  <times/>
+                  <ci> rb10kr </ci>
+                  <ci> FAB_H2O_EPX </ci>
+                </apply>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

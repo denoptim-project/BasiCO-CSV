@@ -1,0 +1,4 @@
+.vscode/*
+examples/Jaraiz_2019/.ipynb_checkpoints/*
+src/__pycache__/*
+tests/__pycache__/*

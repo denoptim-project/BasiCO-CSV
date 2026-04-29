@@ -1,0 +1,8 @@
+name: microkin
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - pip
+  - pip:
+      - copasi-basico
