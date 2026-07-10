@@ -1,6 +1,6 @@
 # Run COPASI Microkinetics from CSV Files
 
-This project is about creating a tool for building and and running microkinetic models [BasiCO](https://basico.readthedocs.io/en/latest/index.html) interface to [COPASI](https://copasi.org/). It ie meant as a shortcut to avoid the tedious generation of COPASI input and replace it with the generation of a CSV file that defined the reaction network and the associated free energy barriers.
+This project is about creating a tool for building and and running microkinetic models [BasiCO](https://basico.readthedocs.io/en/latest/index.html) interface to [COPASI](https://copasi.org/). It ie meant as a shortcut to avoid the tedious generation of COPASI input and replace it with the generation of a CSV file that defines the reaction network and the associated free energy barriers.
 
 *WARNING*: the majority of COPASI's settings are left to default, but this may not be appropriate for your application. 
 
