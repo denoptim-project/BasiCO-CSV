@@ -12,6 +12,7 @@ import scipy.constants as constants
 PRESSURE = 1.0 # atm
 TEMPERATURE = 298.15 # Kelvin
 TIME_DURATION = 3600.0 # seconds
+PLOT_TIME_HOURS_THRESHOLD = 6 * 60 * 60  # seconds; longer runs plot in hours
 
 
 def resolve_user_path(path_str: str, project_root: Path) -> Path:
@@ -258,13 +259,26 @@ def main() -> None:
         print(f"Saved model to: {model_file}")
 
     y_columns = resolve_plot_species_selection(args.show_plot, project_root) if args.show_plot is not None else None
+    plot_df = df.copy()
+    time_values = plot_df.index.to_numpy(dtype=float)
+    use_hours = float(np.nanmax(time_values)) > PLOT_TIME_HOURS_THRESHOLD
+    if use_hours:
+        plot_df.index = time_values / 3600.0
+        time_label = "Time (h)"
+    else:
+        time_label = "Time (s)"
+
     if y_columns:
-        missing_columns = [col for col in y_columns if col not in df.columns]
+        missing_columns = [col for col in y_columns if col not in plot_df.columns]
         if missing_columns:
             raise ValueError(f"Requested species not present in time-course output: {missing_columns}")
-        ax = df.plot(y=y_columns)
+        ax = plot_df.plot(y=y_columns)
     else:
-        ax = df.plot()
+        ax = plot_df.plot()
+
+    ax.set_xlabel(time_label)
+    ax.set_ylabel("Concentration (mol/l)")
+    ax.grid(True, alpha=0.3)
 
     # Keep solid lines for the first color cycle, then use dashed lines.
     colors = plt.rcParams["axes.prop_cycle"].by_key().get("color", [])
